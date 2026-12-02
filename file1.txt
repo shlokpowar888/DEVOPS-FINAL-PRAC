@@ -1,1 +1,2 @@
 Welcome to Git Practical
+Git helps track changes in projects
